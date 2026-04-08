@@ -1,0 +1,19 @@
+{
+  "name": "@coretex-agentic/organ-vectr",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Vectr — stateless vector embedding organ",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test 'test/*.test.js'"
+  },
+  "dependencies": {
+    "@coretex/organ-boot": "file:../../organ-shared-lib",
+    "@huggingface/transformers": "^3.4.0",
+    "express": "^5.2.1"
+  }
+}
